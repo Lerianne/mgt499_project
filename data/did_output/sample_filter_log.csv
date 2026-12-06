@@ -1,0 +1,5 @@
+filter,countries_affected,which,countries_remaining
+start,0,,30
+1. already treated at first observed outcome,5,"HR, IS, NL, NO, SE",25
+2. fewer than 2 observed pre-years or reference year missing,1,EE,24
+3. DRS after last observed outcome -> recoded as control (not removed),2,"HU, RO",24

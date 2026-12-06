@@ -1,0 +1,4 @@
+material,panel_rows,countries_with_outcome,valid_outcome_country_years,invalid_rate_values_removed,countries_excluded_no_preperiod,treated_countries_in_estimation,not_yet_or_never_treated_controls,estimation_rows
+plastic,750,30,659,0,6,8,16,541
+metal,750,29,624,0,6,8,15,509
+glass,750,30,620,14,3,6,21,584

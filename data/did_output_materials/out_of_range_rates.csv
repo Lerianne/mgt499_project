@@ -1,0 +1,15 @@
+geo,country,year,plastic_recycling_rate,rate_flag,material,metal_recycling_rate,glass_recycling_rate
+DK,Denmark,2004,,,glass,,102.7
+DK,Denmark,2006,,,glass,,115.1
+DK,Denmark,2007,,,glass,,128.4
+DK,Denmark,2008,,,glass,,120.9
+DK,Denmark,2009,,,glass,,174.2
+DK,Denmark,2010,,e,glass,,174.2
+EE,Estonia,2019,,b,glass,,105.0
+MT,Malta,2008,,,glass,,142.5
+NO,Norway,2006,,,glass,,106.4
+NO,Norway,2008,,,glass,,100.9
+SE,Sweden,2004,,,glass,,103.6
+SI,Slovenia,2016,,,glass,,100.2
+SI,Slovenia,2018,,,glass,,104.0
+SI,Slovenia,2023,,,glass,,112.0

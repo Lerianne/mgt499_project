@@ -1,0 +1,3 @@
+estimate,ATT simple,se,ATT event-study avg,se (es)
+"CS, no covariates",-5.58,5.7,-8.3,5.06
+TWFE (reference),3.34,4.63,,

@@ -1,0 +1,7 @@
+material,outcome,countries_with_rate_sample,outcome_country_years,countries_excluded_no_preperiod,treated_countries,not_yet_or_never_treated_controls
+plastic,recycled_kg_per_capita,24,541,6,8,16
+plastic,generated_kg_per_capita,24,541,6,8,16
+metal,recycled_kg_per_capita,23,509,6,8,15
+metal,generated_kg_per_capita,23,509,6,8,15
+glass,recycled_kg_per_capita,27,584,3,6,21
+glass,generated_kg_per_capita,27,584,3,6,21
