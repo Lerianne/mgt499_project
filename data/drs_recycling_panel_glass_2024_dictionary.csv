@@ -1,0 +1,36 @@
+column,description,source
+geo,Eurostat geo code (2 letters),Eurostat
+country,Country name,Eurostat
+year,"Calendar year, 2000-2024",Eurostat
+material,Packaging material of this file,constant
+glass_recycling_rate,"Glass packaging recycling rate, %, CLEANED (impossible values set to missing). OUTCOME",Eurostat CEI_WM020
+glass_recycling_rate_raw,"Rate as published by Eurostat, including values above 100% and constant runs",Eurostat CEI_WM020
+glass_recycling_rate_capped,Raw rate capped at 100%. Only for sensitivity checks,derived
+dq_flag,"Why the raw value was flagged: over_100, flat_run, near_zero, manual (empty = fine)",derived
+rate_excluded,True if the raw value was removed from the analysis column,derived
+rate_flag,"Eurostat status flag (b/bd/be = break in series, d = definition differs, e = estimated, p = provisional, i = imputed)",Eurostat
+series_break_flag,"True if rate_flag contains b (break in series), including bp",derived
+definition_differs_flag,True if rate_flag says the definition differs (d or bd),derived
+post_2020_method_period,"1 for 2020 onwards. Many countries change in 2020, probably a reporting-method change (check Eurostat metadata)",derived
+has_drs,"1 if the DRS covering glass was in force on 1 July of the year (1-July rule), else 0. MAIN EXPLANATORY VARIABLE","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+drs_full_year,"1 from the first calendar year with the glass DRS running since 1 January (stricter timing, robustness)","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+has_drs_launch_year,"1 from the calendar year of launch, whatever the month (the earlier coding, robustness)","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+drs_share_of_year,"Share of the calendar year with the glass DRS in force, 0-1 (fraction in the launch year)","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+years_since_drs,year - glass_drs_start; negative = before; empty = no glass DRS by 2024,derived
+drs_group,"1 = DRS in force by 2000, 2 = introduced 2001-2024, 3 = none by 2024 (1-July rule)",derived
+drs_status,"glass_in_drs / other_materials_only (DRS without glass) / no_drs, on 1 July","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+has_any_drs,1 if a single-use DRS for any material was in force on 1 July,"primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+glass_drs_start,First year in which the glass DRS was in force on 1 July (used for has_drs); empty = glass not in a single-use DRS,"primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+glass_drs_start_date,"Launch date of the single-use deposit on glass (EU only). FI and SE: only the year is known, 1 January used",primary sources (DRS_deposit_history_EU)
+drs_start_source,Where the start date comes from,derived
+drs_start_used,"Year the DRS as a whole started per the Global Deposit Book 2024. Kept for comparison, not used",Reloop GDB 2024
+drs_start_deck,"Start year in the older Reloop deck. Kept for comparison, not used",Reloop deck
+drs_start_check,Whether the GDB 2024 year agrees with the deck,derived
+drs_note,"Launch date, deposit changes and scope (EU: primary sources)","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+deposit_max_eur,"Highest deposit on single-use glass, EUR, in force on 1 July; 0 when glass is not in a DRS. EU: ECB annual average FX","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+deposit_min_eur,"Lowest deposit on single-use glass, EUR; 0 when glass is not in a DRS","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+deposit_max_eur_at_start,"deposit_max_eur in the first treated year; one value per country, empty if the DRS predates 2001","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+deposit_structure,flat (one tier) or variable (several tiers) in that year,"primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+deposit_source_year,"Year the deposit value refers to (EU: the same year; IS, NO: Reloop snapshot year)","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+deposit_is_snapshot_year,"True if the deposit value is for this exact year; False = carried forward (IS, NO) or no value","primary sources (DRS_deposit_history_EU); IS, NO: Reloop GDB 2024"
+deposit_source,"primary sources (in force on 1 July) / amount not verified / Reloop snapshot (IS, NO) / no DRS",derived

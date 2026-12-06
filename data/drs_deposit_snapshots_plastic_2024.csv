@@ -1,0 +1,25 @@
+geo,edition,snapshot_year,snapshot_year_imputed,deposit_structure,currency,deposit_min_local,deposit_max_local,deposit_min_eur,deposit_max_eur,deposit_plastic_min_eur,return_rate_pct,return_rate_text,covers_plastic,covers_metal,covers_glass,mechanism,scope_text,refund_text
+DE,Reloop 2020,2018,False,flat,EUR,0.25,0.25,0.25,0.25,,97.0,97% (2018),True,True,True,Return-to-retail,"Plastic, metal, glass (containers 100ml-3L)",€0.25 (USD$0.28)
+DE,Reloop 2022,2021,False,flat,EUR,0.25,0.25,0.25,0.25,,,,True,True,True,Return-to-retail,"Plastic, metal, glass",Fixed: €0.25
+DK,Reloop 2020,2019,False,variable (range),DKK,1.0,3.0,0.13404825737265416,0.4021447721179625,,94.0,94% (2019),True,True,True,Return-to-retail,"Plastic, metal, glass","1 DKK (€0.13, USD$0.15) to 3 DKK (€0.40, USD$0.45)"
+DK,Reloop 2022,2021,False,variable,DKK,1.0,3.0,0.13404825737265416,0.4021447721179625,0.20107238605898126,95.0,95%,True,True,True,Return-to-retail,"Plastic, metal, glass","Variable: Metal, glass <1L: 1 DKK; Plastic <1L: 1.5 DKK; Metal, glass, plastic 1-20L: 3 DKK"
+EE,Reloop 2020,2019,False,flat,EUR,0.1,0.1,0.1,0.1,,90.0,90% (2019),True,True,True,Return-to-retail,"Plastic, metal, glass (containers 100ml-3L)",€0.10 (USD$0.11)
+EE,Reloop 2022,2020,False,flat,EUR,0.1,0.1,0.1,0.1,,91.0,91%,True,True,True,Return-to-retail,"Plastic, metal, glass",Fixed: €0.10
+FI,Reloop 2020,2019,False,variable (range),EUR,0.1,0.4,0.1,0.4,,90.0,90% (2019),True,True,True,Return-to-retail,"Plastic, metal, glass",€0.10 (USD$0.11) to €0.40 (USD$0.45)
+FI,Reloop 2022,2021,False,variable,EUR,0.1,0.4,0.1,0.4,0.1,90.0,90%,True,True,True,Return-to-retail,"Plastic, metal, glass",Variable: Plastic ≤350ml: €0.10; Plastic 351ml-999ml: €0.20; Plastic ≥1L: €0.40; Metal: €0.15; Glass: €0.10
+HR,Reloop 2020,2019,False,flat,HRK,0.5,0.5,0.06666666666666667,0.06666666666666667,,89.0,89% (2019),True,True,True,Return-to-retail,"Plastic, metal, glass (containers >200ml)","0.50 HRK (€0.06, USD$0.07)"
+HR,Reloop 2022,2020,False,flat,HRK,0.5,0.5,0.06666666666666667,0.06666666666666667,,88.0,88%,True,True,True,Return-to-retail,"Plastic, metal, glass",Fixed: 0.50 HRK
+IS,Reloop 2020,2019,False,flat,ISK,16.0,16.0,0.10884353741496598,0.10884353741496598,,87.0,87% (2019),True,True,True,Return-to-depot,"Plastic, metal, glass","16 ISK (€0.11, USD$0.12)"
+IS,Reloop 2022,2021,False,flat,ISK,18.0,18.0,0.12244897959183673,0.12244897959183673,,92.0,92%,True,True,True,Return-to-depot,"Plastic, metal, glass",Fixed: 18 ISK
+IS,Reloop GDB 2024 (manual),2023,False,flat,ISK,20.0,20.0,0.13605442176870747,0.13605442176870747,,,,,,,,,Reloop GDB 2024: flat ISK 20 after the January 2023 increase
+LT,Reloop 2020,2019,False,flat,EUR,0.1,0.1,0.1,0.1,,92.0,92% (2019),True,True,True,Return-to-retail,"Plastic, metal, glass (containers 100ml-3L)",€0.10 (USD$0.11)
+LT,Reloop 2022,2021,False,flat,EUR,0.1,0.1,0.1,0.1,,90.0,90%,True,True,True,Return-to-retail,"Plastic, metal, glass",Fixed: €0.10
+LV,Reloop 2022,2022,True,flat,EUR,0.1,0.1,0.1,0.1,,,,True,True,True,Return-to-retail,"Plastic, metal, glass",Fixed: €0.10
+MT,Reloop 2022,2022,True,flat,EUR,0.1,0.1,0.1,0.1,,,,True,True,True,Return-to-retail,"Plastic, metal, glass",Fixed: €0.10
+NL,Reloop 2020,2018,False,flat,EUR,0.25,0.25,0.25,0.25,,95.0,95% (2018),True,False,False,Return-to-retail,Plastic (containers ≥ 800ml),€0.25 (USD$0.28)
+NL,Reloop 2022,2021,False,flat,EUR,0.25,0.25,0.25,0.25,,,Plastic <1L: 57%; Plastic 1-3L: 90%,True,False,False,Return-to-retail,Plastic (expansion to cans 31/12/2022),Fixed: €0.25
+NO,Reloop 2020,2019,False,variable (range),NOK,2.0,3.0,0.19607843137254904,0.2941176470588236,,89.0,89% (2019),True,True,False,Return-to-retail,"Plastic, metal","2 NOK (€0.16, USD$0.18) to 3 NOK (€0.25, USD$0.26)"
+NO,Reloop 2022,2021,False,variable,NOK,2.0,3.0,0.19607843137254904,0.2941176470588236,0.19607843137254904,93.0,93%,True,True,False,Return-to-retail,"Plastic, metal","Variable: Plastic, metal <0.5L: 2 NOK; Plastic, metal ≥0.5L: 3 NOK"
+SE,Reloop 2020,2019,False,variable (range),SEK,1.0,2.0,0.09615384615384615,0.1923076923076923,,84.0,84% (2019),True,True,False,Return-to-retail,"Plastic, metal","1 SEK (€0.11, USD$0.12) to 2 SEK (€0.22, USD$0.24)"
+SE,Reloop 2022,2021,False,variable,SEK,1.0,2.0,0.09615384615384615,0.1923076923076923,0.09615384615384615,86.0,86%,True,True,False,Return-to-retail,"Plastic, metal",Variable: Metal: 1 SEK (VAT incl.); Plastic ≤1L: 1 SEK (VAT incl.); Plastic >1L: 2 SEK (VAT incl.)
+SK,Reloop 2022,2022,True,flat,EUR,0.15,0.15,0.15,0.15,,,,True,True,False,Return-to-retail,"Plastic, metal",Fixed: €0.15
