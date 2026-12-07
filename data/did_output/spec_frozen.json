@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-12-06T18:15:05",
+  "spec": {
+    "outcome_col": "plastic_recycling_rate",
+    "treatment": "adoption of a plastic-inclusive DRS; binary, absorbing; g = first year with has_drs == 1",
+    "unit_period": "country x year, 2000-2024",
+    "estimator": "Callaway-Sant'Anna",
+    "control_group": "notyettreated",
+    "est_method": "dr",
+    "base_period": "universal",
+    "anticipation": 1,
+    "covariates": [
+      "log_gdp0",
+      "epr0"
+    ],
+    "cluster_by_country": true,
+    "seed": 12345,
+    "treatment_timing": "start_year",
+    "drop_provisional": false,
+    "drop_break_flagged": false
+  }
+}
